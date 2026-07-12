@@ -33,7 +33,7 @@ export default function Hero() {
           </h1>
 
           <h2 className="text-3xl mt-6 font-semibold text-cyan-400">
-            React Developer | MERN Learner | AI Enthusiast
+            React Learner | MERN Learner | AI Enthusiast
           </h2>
 
           <p className="mt-8 text-slate-300 leading-8">
