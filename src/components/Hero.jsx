@@ -62,7 +62,7 @@ export default function Hero() {
             {/* Download Resume */}
 
             <a
-              href="/Santosh_Ganji_Resume.pdf"
+              href="/Santosh_Ganji_Resume.png"
               download
               className="flex items-center gap-3 rounded-xl border border-cyan-500 px-8 py-4 font-semibold text-cyan-400 transition duration-300 hover:bg-cyan-500 hover:text-slate-900 hover:shadow-[0_0_30px_rgba(6,182,212,0.5)]"
             >
