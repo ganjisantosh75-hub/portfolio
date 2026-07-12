@@ -37,10 +37,13 @@ export default function Hero() {
           </h2>
 
           <p className="mt-8 text-slate-300 leading-8">
-            BCA 3rd Year Student passionate about
+            {/* BCA 3rd Year Student passionate about
             building beautiful, responsive web
             applications using React, Tailwind CSS
-            and modern technologies.
+            and modern technologies. */}
+            BCA (3rd Year) Student | Full Stack MERN Developer 
+            | React.js • Node.js • Express.js • MongoDB | 
+            Building Real-World Web Applications
           </p>
 
           {/* Buttons */}
