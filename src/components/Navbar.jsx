@@ -18,7 +18,7 @@ export default function Navbar() {
 
         <h1 className="text-3xl font-bold">
 
-          <span className="text-cyan-400">Santosh</span>
+          <span className="text-cyan-400">MR.SH</span>
 
         </h1>
 
