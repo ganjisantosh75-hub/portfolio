@@ -72,7 +72,7 @@ export default function Skills() {
 
           <StatCard
             icon={<FaCode />}
-            value="1000+"
+            value="10+"
             title="Hours Coding"
           />
 
